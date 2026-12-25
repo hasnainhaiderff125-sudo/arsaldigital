@@ -35,3 +35,38 @@
 }
 
 .hero-support{font-size:clamp(17px,2.2vw,21px);font-weight:600;color:var(--accent-ink);margin:-4px 0 16px;line-height:1.35}
+
+/* New Year offer (ends 31 Dec 2026). Safe to delete this block afterwards. */
+.ny-over .ny-only,.ny-offer[hidden]{display:none!important}
+.ny-bar{position:relative;background:#0B6B2E;color:#fff;border-bottom:3px solid #2ECC63;font:700 17px/1.4 Inter,system-ui,sans-serif;overflow:hidden}
+.ny-view{display:flex;align-items:center;height:60px;overflow:hidden;color:inherit;text-decoration:none}
+.ny-track{display:flex;flex:none;width:max-content;animation:ny-scroll 48s linear infinite;will-change:transform}
+.ny-half,.ny-msg{display:flex;flex:none;align-items:center;white-space:nowrap}
+.ny-msg>*{margin-right:22px}
+.ny-msg b{font-family:Sora,system-ui,sans-serif;font-weight:800;font-size:1.08em;color:#C9FFDA}
+.ny-msg em{font-style:normal;font-weight:700;color:#06140C;background:#fff;border-radius:999px;padding:4px 15px;font-weight:800}
+.ny-msg i{width:6px;height:6px;border-radius:50%;background:#6BF29A}
+@keyframes ny-scroll{to{transform:translate3d(-50%,0,0)}}
+.ny-bar:hover .ny-track,.ny-bar:focus-within .ny-track{animation-play-state:paused}
+.ny-offer{margin:14px 0;padding:14px;border:1.5px solid var(--accent);border-radius:var(--radius-m);background:var(--bg2);color:var(--text);text-align:center}
+.ny-offer p{margin:0}
+.ny-offer .ny-tag{display:inline-block;background:#0B6B2E;color:#fff;border-radius:999px;padding:3px 12px;font-size:12px;font-weight:700}
+.ny-offer .ny-sum{font:700 18px/1.35 Sora,system-ui,sans-serif;margin-top:9px;color:var(--text)}
+.ny-sum strong{color:var(--accent-ink)}
+.ny-offer .ny-total{font-weight:700;font-size:14px;color:var(--text)}
+.ny-offer .ny-small{font-size:12.5px;color:var(--text2);margin-top:6px}
+.ny-acc{border:0;margin:12px 0 0;padding:0;display:flex;gap:8px;min-width:0}
+.ny-acc legend{font-size:12.5px;font-weight:600;margin:0 auto 6px}
+.ny-acc label{flex:1;position:relative;cursor:pointer}
+.ny-acc input{position:absolute;opacity:0}
+.ny-acc span{display:block;padding:9px 6px;border:1px solid var(--border2);border-radius:var(--radius-s);background:var(--card);font-size:13px;font-weight:600}
+.ny-acc input:checked+span{background:#0B6B2E;border-color:#0B6B2E;color:#fff}
+.ny-acc input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+.ny-info{max-width:880px;margin:22px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ny-info-title{grid-column:1/-1;text-align:center;font-weight:700;color:var(--text);margin:0}
+.ny-card{display:flex;gap:12px;padding:14px 16px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-m);box-shadow:var(--shadow-1);text-align:left}
+.ny-card svg{width:24px;height:24px;flex:none;color:var(--accent)}
+.ny-card b{color:var(--text)}
+.ny-card p{margin:3px 0 0;font-size:13.5px;line-height:1.55;color:var(--text2)}
+@media(max-width:640px){.ny-bar{font-size:15px}.ny-view{height:52px}.ny-track{animation-duration:38s}.ny-info{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.ny-view{height:auto;margin:0;padding:8px 12px}.ny-track{animation:none!important;width:auto}.ny-half+.ny-half,.ny-msg+.ny-msg,.ny-msg i{display:none}.ny-half,.ny-msg{flex:1;flex-wrap:wrap;justify-content:center;white-space:normal;text-align:center}.ny-msg>*{margin:2px 6px}}
